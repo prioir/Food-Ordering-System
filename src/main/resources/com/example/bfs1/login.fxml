@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="501.0" prefWidth="334.0" style="-fx-background-color: #333331;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bfs1.controller.Login">
+   <children>
+      <Button fx:id="gotologinEvent" layoutX="123.0" layoutY="291.0" mnemonicParsing="false" onAction="#gotologinEvent" style="-fx-background-radius: 10; -fx-cursor: hand; -fx-background-color: #f24c04;" text="Login" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Button>
+      <TextField fx:id="nameField" layoutX="82.0" layoutY="175.0" promptText="username" />
+      <PasswordField fx:id="password" layoutX="81.0" layoutY="237.0" promptText="password" />
+      <Label alignment="CENTER" layoutX="-2.0" layoutY="53.0" prefHeight="49.0" prefWidth="300.0" style="-fx-background-color: #d7a996;" text="            Login" textFill="#f24c04">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="usernamefield" layoutX="82.0" layoutY="154.0" text="Username" textFill="WHITE" />
+      <Label layoutX="82.0" layoutY="214.0" text="Password" textFill="#fdfcfc" />
+      <Label layoutX="89.0" layoutY="337.0" text="Don't have an account" textFill="WHITE" />
+      <Label layoutX="110.0" layoutY="357.0" onMouseClicked="#gotoregister" style="-fx-cursor: hand;" text="Register Here" textFill="#de1e09" underline="true" />
+      <ImageView fitHeight="167.0" fitWidth="167.0" layoutX="-35.0" layoutY="-25.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/pp1.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="148.0" fitWidth="149.0" layoutX="192.0" layoutY="389.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/pp1.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="127.0" fitWidth="128.0" layoutX="7.0" layoutY="401.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/pp2.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="errortx" layoutX="17.0" layoutY="269.0" prefHeight="17.0" prefWidth="281.0" textFill="#ff0202" />
+   </children>
+</AnchorPane>
